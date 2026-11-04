@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="MicroPythonTools">
+    <option name="activeWebReplPresetId" value="ed35f90d-8f2d-4a3c-becf-34752a012283" />
+    <option name="pluginEnabled" value="true" />
+    <option name="portName" />
+    <option name="webReplPresets">
+      <map>
+        <entry key="ed35f90d-8f2d-4a3c-becf-34752a012283" value="{&quot;id&quot;:&quot;ed35f90d-8f2d-4a3c-becf-34752a012283&quot;,&quot;name&quot;:&quot;Default&quot;}" />
+      </map>
+    </option>
+    <option name="webReplPresetsMigrated" value="true" />
+  </component>
+</project>
