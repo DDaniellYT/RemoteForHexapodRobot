@@ -1,0 +1,77 @@
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.app {
+  margin: 40px auto;
+  padding: 0 24px;
+  max-width: 1600px; /* Controls how big both panels can get */
+  font-family: sans-serif;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+}
+
+.left-panel,
+.right-panel {
+  flex: 1;       /* Forces both panels to take up equal width */
+  min-width: 0;  /* Prevents flex items from overflowing their bounds */
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+
+.slider-row {
+  margin-top: 20px;
+}
+
+.slider-row input[type="range"] {
+  width: 100%;
+}
+
+.status {
+  margin-top: 24px;
+  color: gray;
+}
+
+.status.error {
+  color: crimson;
+}
+.app-layout {
+  display: grid;
+  grid-template-columns: minmax(400px, 520px) minmax(500px, 1fr);
+  gap: 20px;
+  padding: 20px;
+  align-items: start;
+}
+
+.remote-panel {
+  min-width: 0;
+}
+
+.visual-panel {
+  min-width: 0;
+  position: sticky;
+  top: 20px;
+}
+
+@media (max-width: 1000px) {
+  .app-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .visual-panel {
+    position: static;
+  }
+}
